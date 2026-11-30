@@ -1,4 +1,6 @@
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -6,13 +8,15 @@
 
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
-  background-color: #f0f4f8;
+  background: #f0f4f8;
   color: #1a1a2e;
   min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
 }
 
 #root {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  align-items: stretch;
 }
