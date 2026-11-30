@@ -27,16 +27,16 @@ function Registration() {
   };
 
   return (
-    <>
-      <div className="sss-header">
-        <p>Republic of the Philippines</p>
-        <h1>SOCIAL SECURITY SYSTEM</h1>
-      </div>
+    <div className="reg-wrapper">
+      <div className="reg-card">
 
-      <div className="page-title-bar">PERSONAL RECORD</div>
+        {/* Header */}
+        <p className="republic">REPUBLIC OF THE PHILIPPINES</p>
+        <h1 className="sss-name">SOCIAL SECURITY SYSTEM</h1>
+        <h2 className="personal-record">PERSONAL RECORD</h2>
 
-      <div className="reg-page">
-        <h2>I. APPLICANT INFORMATION</h2>
+        {/* Section Title */}
+        <div className="section-title">I. APPLICANT INFORMATION</div>
 
         <form onSubmit={handleSubmit}>
 
@@ -54,7 +54,7 @@ function Registration() {
               <label>Middle Name</label>
               <input type="text" name="middleName" value={form.middleName} onChange={handleChange} />
             </div>
-            <div className="form-group" style={{ maxWidth: 90 }}>
+            <div className="form-group suffix-group">
               <label>Suffix</label>
               <select name="suffix" value={form.suffix} onChange={handleChange}>
                 <option value="">—</option>
@@ -78,7 +78,7 @@ function Registration() {
             </div>
           </div>
 
-          {/* Sex */}
+          {/* Sex & Civil Status */}
           <div className="form-row">
             <div className="form-group">
               <label>Sex</label>
@@ -93,8 +93,6 @@ function Registration() {
                 </label>
               </div>
             </div>
-
-            {/* Civil Status */}
             <div className="form-group">
               <label>Civil Status</label>
               <div className="radio-group">
@@ -110,7 +108,7 @@ function Registration() {
 
           {/* Citizenship */}
           <div className="form-row">
-            <div className="form-group" style={{ maxWidth: 260 }}>
+            <div className="form-group">
               <label>Citizenship</label>
               <select name="citizenship" value={form.citizenship} onChange={handleChange}>
                 <option value="">— Select —</option>
@@ -119,8 +117,10 @@ function Registration() {
                 <option>Foreign National</option>
               </select>
             </div>
+            <div className="form-group" />
           </div>
 
+          {/* Actions */}
           <div className="form-actions">
             <button type="button" className="btn-back" onClick={() => navigate("/")}>← Back</button>
             <button type="submit" className="btn-next">Next →</button>
@@ -128,7 +128,7 @@ function Registration() {
 
         </form>
       </div>
-    </>
+    </div>
   );
 }
 
